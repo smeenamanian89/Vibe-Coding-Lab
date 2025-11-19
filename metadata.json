@@ -1,0 +1,5 @@
+{
+  "name": "Hypothesis Gravity Map",
+  "description": "An AI-powered tool that visualizes the strength and weaknesses of research hypotheses based on ingested evidence, model capabilities, and market signals, helping researchers prioritize experiments and refine ideas.",
+  "requestFramePermissions": []
+}
